@@ -1,0 +1,67 @@
+Command: ninja all
+[1/75] Building C object esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_init.c.obj
+[2/75] Building C object esp-idf/esp_local_ctrl/CMakeFiles/__idf_esp_local_ctrl.dir/proto-c/esp_local_ctrl.pb-c.c.obj
+[3/75] Building C object esp-idf/sensor_driver/CMakeFiles/__idf_sensor_driver.dir/sensor_driver.c.obj
+[4/75] Building C object esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_uart.c.obj
+[5/75] Building C object esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_flash.c.obj
+[6/75] Building C object esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_common.c.obj
+[7/75] Building C object esp-idf/esp_local_ctrl/CMakeFiles/__idf_esp_local_ctrl.dir/src/esp_local_ctrl_transport_httpd.c.obj
+[8/75] Building C object esp-idf/esp_local_ctrl/CMakeFiles/__idf_esp_local_ctrl.dir/src/esp_local_ctrl_handler.c.obj
+[9/75] Building C object esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_elf.c.obj
+[10/75] Building C object esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_binary.c.obj
+[11/75] Building C object esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_sha.c.obj
+[12/75] Building C object esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/core_dump_crc.c.obj
+[13/75] Linking C static library esp-idf\wear_levelling\libwear_levelling.a
+[14/75] Building C object esp-idf/espcoredump/CMakeFiles/__idf_espcoredump.dir/src/port/riscv/core_dump_port.c.obj
+[15/75] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/diskio/diskio_rawflash.c.obj
+[16/75] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/diskio/diskio_wl.c.obj
+[17/75] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/diskio/diskio.c.obj
+[18/75] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/src/ffunicode.c.obj
+[19/75] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/port/freertos/ffsystem.c.obj
+[20/75] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/diskio/diskio_sdmmc.c.obj
+[21/75] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/src/ff.c.obj
+[22/75] Linking C static library esp-idf\json\libjson.a
+[23/75] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/vfs/vfs_fat_sdmmc.c.obj
+[24/75] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/vfs/vfs_fat.c.obj
+[25/75] Building C object esp-idf/fatfs/CMakeFiles/__idf_fatfs.dir/vfs/vfs_fat_spiflash.c.obj
+[26/75] Building C object esp-idf/mqtt/CMakeFiles/__idf_mqtt.dir/esp-mqtt/lib/mqtt_msg.c.obj
+[27/75] Building C object esp-idf/mqtt/CMakeFiles/__idf_mqtt.dir/esp-mqtt/lib/platform_esp32_idf.c.obj
+[28/75] Building C object esp-idf/nvs_sec_provider/CMakeFiles/__idf_nvs_sec_provider.dir/nvs_sec_provider.c.obj
+[29/75] Building C object esp-idf/mqtt/CMakeFiles/__idf_mqtt.dir/esp-mqtt/lib/mqtt_outbox.c.obj
+[30/75] Building C object esp-idf/rt/CMakeFiles/__idf_rt.dir/FreeRTOS_POSIX_utils.c.obj
+[31/75] Building C object esp-idf/rt/CMakeFiles/__idf_rt.dir/FreeRTOS_POSIX_mqueue.c.obj
+[32/75] Building C object esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/spiffs/src/spiffs_cache.c.obj
+[33/75] Building C object esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/spiffs_api.c.obj
+[34/75] Building C object esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/spiffs/src/spiffs_gc.c.obj
+[35/75] Building C object esp-idf/mqtt/CMakeFiles/__idf_mqtt.dir/esp-mqtt/mqtt_client.c.obj
+[36/75] Building C object esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/spiffs/src/spiffs_check.c.obj
+[37/75] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/wifi_config.c.obj
+[38/75] Building C object esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/spiffs/src/spiffs_nucleus.c.obj
+[39/75] Building C object esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/spiffs/src/spiffs_hydrogen.c.obj
+[40/75] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/wifi_scan.c.obj
+[41/75] Building C object esp-idf/spiffs/CMakeFiles/__idf_spiffs.dir/esp_spiffs.c.obj
+[42/75] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/wifi_ctrl.c.obj
+[43/75] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/proto-c/wifi_config.pb-c.c.obj
+[44/75] Linking C static library esp-idf\sensor_driver\libsensor_driver.a
+[45/75] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/proto-c/wifi_constants.pb-c.c.obj
+[46/75] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/proto-c/wifi_scan.pb-c.c.obj
+[47/75] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/handlers.c.obj
+[48/75] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/scheme_console.c.obj
+[49/75] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/proto-c/wifi_ctrl.pb-c.c.obj
+[50/75] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/sensor_test.c.obj
+FAILED: esp-idf/main/CMakeFiles/__idf_main.dir/sensor_test.c.obj 
+ccache C:\Users\ASUS\.espressif\tools\riscv32-esp-elf\esp-14.2.0_20241119\riscv32-esp-elf\bin\riscv32-esp-elf-gcc.exe -DESP_PLATFORM -DIDF_VER=\"v5.5.1\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -IE:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/sensor_test/build/config -IE:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/sensor_test/main -IE:/esp-idf-v5.5.1/components/newlib/platform_include -IE:/esp-idf-v5.5.1/components/freertos/config/include -IE:/esp-idf-v5.5.1/components/freertos/config/include/freertos -IE:/esp-idf-v5.5.1/components/freertos/config/riscv/include -IE:/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/include -IE:/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/portable/riscv/include -IE:/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/portable/riscv/include/freertos -IE:/esp-idf-v5.5.1/components/freertos/esp_additions/include -IE:/esp-idf-v5.5.1/components/esp_hw_support/include -IE:/esp-idf-v5.5.1/components/esp_hw_support/include/soc -IE:/esp-idf-v5.5.1/components/esp_hw_support/include/soc/esp32c3 -IE:/esp-idf-v5.5.1/components/esp_hw_support/dma/include -IE:/esp-idf-v5.5.1/components/esp_hw_support/ldo/include -IE:/esp-idf-v5.5.1/components/esp_hw_support/debug_probe/include -IE:/esp-idf-v5.5.1/components/esp_hw_support/mspi_timing_tuning/include -IE:/esp-idf-v5.5.1/components/esp_hw_support/mspi_timing_tuning/tuning_scheme_impl/include -IE:/esp-idf-v5.5.1/components/esp_hw_support/power_supply/include -IE:/esp-idf-v5.5.1/components/esp_hw_support/port/esp32c3/. -IE:/esp-idf-v5.5.1/components/esp_hw_support/port/esp32c3/include -IE:/esp-idf-v5.5.1/components/heap/include -IE:/esp-idf-v5.5.1/components/heap/tlsf -IE:/esp-idf-v5.5.1/components/log/include -IE:/esp-idf-v5.5.1/components/soc/include -IE:/esp-idf-v5.5.1/components/soc/esp32c3 -IE:/esp-idf-v5.5.1/components/soc/esp32c3/include -IE:/esp-idf-v5.5.1/components/soc/esp32c3/register -IE:/esp-idf-v5.5.1/components/hal/platform_port/include -IE:/esp-idf-v5.5.1/components/hal/esp32c3/include -IE:/esp-idf-v5.5.1/components/hal/include -IE:/esp-idf-v5.5.1/components/esp_rom/include -IE:/esp-idf-v5.5.1/components/esp_rom/esp32c3/include -IE:/esp-idf-v5.5.1/components/esp_rom/esp32c3/include/esp32c3 -IE:/esp-idf-v5.5.1/components/esp_rom/esp32c3 -IE:/esp-idf-v5.5.1/components/esp_common/include -IE:/esp-idf-v5.5.1/components/esp_system/include -IE:/esp-idf-v5.5.1/components/esp_system/port/soc -IE:/esp-idf-v5.5.1/components/esp_system/port/include/riscv -IE:/esp-idf-v5.5.1/components/esp_system/port/include/private -IE:/esp-idf-v5.5.1/components/riscv/include -IE:/esp-idf-v5.5.1/components/lwip/include -IE:/esp-idf-v5.5.1/components/lwip/include/apps -IE:/esp-idf-v5.5.1/components/lwip/include/apps/sntp -IE:/esp-idf-v5.5.1/components/lwip/lwip/src/include -IE:/esp-idf-v5.5.1/components/lwip/port/include -IE:/esp-idf-v5.5.1/components/lwip/port/freertos/include -IE:/esp-idf-v5.5.1/components/lwip/port/esp32xx/include -IE:/esp-idf-v5.5.1/components/lwip/port/esp32xx/include/arch -IE:/esp-idf-v5.5.1/components/lwip/port/esp32xx/include/sys -IE:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/sensor_test/components/sensor_driver -IE:/esp-idf-v5.5.1/components/driver/deprecated -IE:/esp-idf-v5.5.1/components/driver/i2c/include -IE:/esp-idf-v5.5.1/components/driver/touch_sensor/include -IE:/esp-idf-v5.5.1/components/driver/twai/include -IE:/esp-idf-v5.5.1/components/esp_pm/include -IE:/esp-idf-v5.5.1/components/esp_ringbuf/include -IE:/esp-idf-v5.5.1/components/esp_driver_gpio/include -IE:/esp-idf-v5.5.1/components/esp_driver_pcnt/include -IE:/esp-idf-v5.5.1/components/esp_driver_gptimer/include -IE:/esp-idf-v5.5.1/components/esp_driver_spi/include -IE:/esp-idf-v5.5.1/components/esp_driver_mcpwm/include -IE:/esp-idf-v5.5.1/components/esp_driver_ana_cmpr/include -IE:/esp-idf-v5.5.1/components/esp_driver_i2s/include -IE:/esp-idf-v5.5.1/components/esp_driver_sdmmc/include -IE:/esp-idf-v5.5.1/components/sdmmc/include -IE:/esp-idf-v5.5.1/components/esp_driver_sdspi/include -IE:/esp-idf-v5.5.1/components/esp_driver_sdio/include -IE:/esp-idf-v5.5.1/components/esp_driver_dac/include -IE:/esp-idf-v5.5.1/components/esp_driver_rmt/include -IE:/esp-idf-v5.5.1/components/esp_driver_tsens/include -IE:/esp-idf-v5.5.1/components/esp_driver_sdm/include -IE:/esp-idf-v5.5.1/components/esp_driver_i2c/include -IE:/esp-idf-v5.5.1/components/esp_driver_uart/include -IE:/esp-idf-v5.5.1/components/vfs/include -IE:/esp-idf-v5.5.1/components/esp_driver_ledc/include -IE:/esp-idf-v5.5.1/components/esp_driver_parlio/include -IE:/esp-idf-v5.5.1/components/esp_driver_usb_serial_jtag/include -IE:/esp-idf-v5.5.1/components/esp_driver_twai/include -march=rv32imc_zicsr_zifencei  -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror=all -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-error=extra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -nostartfiles -Og -fno-shrink-wrap -fmacro-prefix-map=E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/sensor_test=. -fmacro-prefix-map=E:/esp-idf-v5.5.1=/IDF -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -std=gnu17 -Wno-old-style-declaration -MD -MT esp-idf/main/CMakeFiles/__idf_main.dir/sensor_test.c.obj -MF esp-idf\main\CMakeFiles\__idf_main.dir\sensor_test.c.obj.d -o esp-idf/main/CMakeFiles/__idf_main.dir/sensor_test.c.obj -c E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/sensor_test/main/sensor_test.c
+E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/sensor_test/main/sensor_test.c:1:10: fatal error: sensor_driver: No such file or directory
+    1 | #include "sensor_driver"
+      |          ^~~~~~~~~~~~~~~
+compilation terminated.
+[51/75] Linking C static library esp-idf\app_trace\libapp_trace.a
+[52/75] Linking C static library esp-idf\cmock\libcmock.a
+[53/75] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/manager.c.obj
+[54/75] Linking C static library esp-idf\esp_driver_cam\libesp_driver_cam.a
+[55/75] Linking C static library esp-idf\esp_hid\libesp_hid.a
+[56/75] Linking C static library esp-idf\esp_eth\libesp_eth.a
+[57/75] Linking C static library esp-idf\esp_lcd\libesp_lcd.a
+[58/75] Linking C static library esp-idf\esp_local_ctrl\libesp_local_ctrl.a
+[59/75] Building C object esp-idf/wifi_provisioning/CMakeFiles/__idf_wifi_provisioning.dir/src/scheme_softap.c.obj
+ninja: build stopped: subcommand failed.

@@ -1,0 +1,358 @@
+Command: C:\Users\ASUS\.espressif\python_env\idf5.5_py3.10_env\Scripts\python.exe E:\esp-idf-v5.5.1\tools/idf_monitor.py -p COM6 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\esp-idf\examples\get-started\book-esp32c3-iot-projects-main\device_firmware\htn\sensor_test\build\sensor_test.elf E:\esp-idf\examples\get-started\book-esp32c3-iot-projects-main\device_firmware\htn\sensor_test\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ASUS\.espressif\python_env\idf5.5_py3.10_env\Scripts\python.exe' 'E:\esp-idf-v5.5.1\tools\idf.py' '-p' 'COM6'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x2fd0
+entry 0x403cbf1a
+[0;32mI (30) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (30) boot: compile time Dec  5 2025 10:41:29[0m
+[0;32mI (30) boot: chip revision: v0.3[0m
+[0;32mI (30) boot: efuse block revision: v1.1[0m
+[0;32mI (34) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (38) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c3: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0919ch ( 37276) map[0m
+[0;32mI (95) esp_image: segment 1: paddr=000191c4 vaddr=3fc8bc00 size=013a0h (  5024) load[0m
+[0;32mI (97) esp_image: segment 2: paddr=0001a56c vaddr=40380000 size=05aach ( 23212) load[0m
+[0;32mI (108) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=17954h ( 96596) map[0m
+[0;32mI (127) esp_image: segment 4: paddr=0003797c vaddr=40385aac size=06010h ( 24592) load[0m
+[0;32mI (131) esp_image: segment 5: paddr=0003d994 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (135) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (136) boot: Disabling RNG early entropy source...[0m
+[0;32mI (152) cpu_start: Unicore app[0m
+[0;32mI (160) cpu_start: Pro cpu start user code[0m
+[0;32mI (160) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (160) app_init: Application information:[0m
+[0;32mI (160) app_init: Project name:     sensor_test[0m
+[0;32mI (164) app_init: App version:      1[0m
+[0;32mI (168) app_init: Compile time:     Dec  5 2025 10:37:00[0m
+[0;32mI (173) app_init: ELF file SHA256:  7afa89314...[0m
+[0;32mI (177) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (181) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (185) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (189) efuse_init: Chip rev:         v0.3[0m
+[0;32mI (193) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (199) heap_init: At 3FC8DE60 len 000321A0 (200 KiB): RAM[0m
+[0;32mI (204) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (210) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (216) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (222) spi_flash: detected chip: generic[0m
+[0;32mI (225) spi_flash: flash io: dio[0m
+[0;33mW (228) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (240) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (247) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (253) main_task: Started on CPU0[0m
+[0;32mI (263) main_task: Calling app_main()[0m
+[0;32mI (263) Sensor Driver: PIR sensor initialized on GPIO 3[0m
+[0;32mI (263) Sensor test: Initialize all sensors success[0m
+[0;32mI (293) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (293) Sensor Driver: No Item[0m
+[0;32mI (2313) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (2313) Sensor Driver: No Item[0m
+[0;32mI (4333) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (4333) Sensor Driver: No Item[0m
+[0;32mI (6353) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (6353) Sensor Driver: No Item[0m
+[0;32mI (8373) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (8373) Sensor Driver: No Item[0m
+[0;32mI (10393) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (10393) Sensor Driver: Have Items[0m
+[0;32mI (12413) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (12413) Sensor Driver: No Item[0m
+[0;32mI (14433) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (14433) Sensor Driver: No Item[0m
+[0;32mI (16453) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (16453) Sensor Driver: No Item[0m
+[0;32mI (18473) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (18473) Sensor Driver: No Item[0m
+[0;32mI (20493) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (20493) Sensor Driver: No Item[0m
+[0;32mI (22513) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (22513) Sensor Driver: No Item[0m
+[0;32mI (24533) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (24533) Sensor Driver: No Item[0m
+[0;32mI (26553) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (26553) Sensor Driver: No Item[0m
+[0;32mI (28573) Sensor test: Humidity: 72.00% Temperature: 26.00°C[0m
+[0;32mI (28573) Sensor Driver: No Item[0m
+[0;32mI (30593) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (30593) Sensor Driver: No Item[0m
+[0;32mI (32613) Sensor test: Humidity: 72.00% Temperature: 26.00°C[0m
+[0;32mI (32613) Sensor Driver: No Item[0m
+[0;32mI (34633) Sensor test: Humidity: 72.00% Temperature: 26.00°C[0m
+[0;32mI (34633) Sensor Driver: No Item[0m
+[0;32mI (36653) Sensor test: Humidity: 72.00% Temperature: 26.00°C[0m
+[0;32mI (36653) Sensor Driver: No Item[0m
+[0;32mI (38673) Sensor test: Humidity: 72.00% Temperature: 26.00°C[0m
+[0;32mI (38673) Sensor Driver: No Item[0m
+[0;32mI (40693) Sensor test: Humidity: 72.00% Temperature: 26.00°C[0m
+[0;32mI (40693) Sensor Driver: Have Items[0m
+[0;32mI (42713) Sensor test: Humidity: 72.00% Temperature: 26.00°C[0m
+[0;32mI (42713) Sensor Driver: No Item[0m
+[0;32mI (44733) Sensor test: Humidity: 72.00% Temperature: 26.00°C[0m
+[0;32mI (44733) Sensor Driver: No Item[0m
+[0;32mI (46753) Sensor test: Humidity: 72.00% Temperature: 26.00°C[0m
+[0;32mI (46753) Sensor Driver: No Item[0m
+[0;32mI (48773) Sensor test: Humidity: 72.00% Temperature: 26.00°C[0m
+[0;32mI (48773) Sensor Driver: No Item[0m
+[0;32mI (50793) Sensor test: Humidity: 72.00% Temperature: 26.00°C[0m
+[0;32mI (50793) Sensor Driver: No Item[0m
+[0;32mI (52813) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (52813) Sensor Driver: No Item[0m
+[0;32mI (54833) Sensor test: Humidity: 72.00% Temperature: 26.00°C[0m
+[0;32mI (54833) Sensor Driver: No Item[0m
+[0;32mI (56853) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (56853) Sensor Driver: No Item[0m
+[0;32mI (58873) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (58873) Sensor Driver: No Item[0m
+[0;32mI (60893) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (60893) Sensor Driver: No Item[0m
+[0;32mI (62913) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (62913) Sensor Driver: No Item[0m
+[0;32mI (64933) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (64933) Sensor Driver: No Item[0m
+[0;32mI (66953) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (66953) Sensor Driver: No Item[0m
+[0;32mI (68973) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (68973) Sensor Driver: No Item[0m
+[0;32mI (70993) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (70993) Sensor Driver: No Item[0m
+[0;32mI (73013) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (73013) Sensor Driver: Have Items[0m
+[0;32mI (75033) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (75033) Sensor Driver: No Item[0m
+[0;32mI (77053) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (77053) Sensor Driver: No Item[0m
+[0;32mI (79073) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (79073) Sensor Driver: No Item[0m
+[0;32mI (81093) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (81093) Sensor Driver: No Item[0m
+[0;32mI (83113) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (83113) Sensor Driver: No Item[0m
+[0;32mI (85133) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (85133) Sensor Driver: Have Items[0m
+[0;32mI (87153) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (87153) Sensor Driver: No Item[0m
+[0;32mI (89173) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (89173) Sensor Driver: No Item[0m
+[0;32mI (91193) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (91193) Sensor Driver: No Item[0m
+[0;32mI (93213) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (93213) Sensor Driver: No Item[0m
+[0;32mI (95233) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (95233) Sensor Driver: Have Items[0m
+[0;32mI (97253) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (97253) Sensor Driver: Have Items[0m
+[0;32mI (99273) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (99273) Sensor Driver: Have Items[0m
+[0;32mI (101293) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (101293) Sensor Driver: Have Items[0m
+[0;32mI (103313) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (103313) Sensor Driver: Have Items[0m
+[0;32mI (105333) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (105333) Sensor Driver: Have Items[0m
+[0;32mI (107353) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (107353) Sensor Driver: Have Items[0m
+[0;32mI (109373) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (109373) Sensor Driver: Have Items[0m
+[0;32mI (111393) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (111393) Sensor Driver: Have Items[0m
+[0;32mI (113413) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (113413) Sensor Driver: Have Items[0m
+[0;32mI (115433) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (115433) Sensor Driver: Have Items[0m
+[0;32mI (117453) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (117453) Sensor Driver: Have Items[0m
+[0;32mI (119473) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (119473) Sensor Driver: Have Items[0m
+[0;32mI (121493) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (121493) Sensor Driver: Have Items[0m
+[0;32mI (123513) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (123513) Sensor Driver: Have Items[0m
+[0;32mI (125533) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (125533) Sensor Driver: Have Items[0m
+[0;32mI (127553) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (127553) Sensor Driver: Have Items[0m
+[0;32mI (129573) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (129573) Sensor Driver: Have Items[0m
+[0;32mI (131593) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (131593) Sensor Driver: Have Items[0m
+[0;32mI (133613) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (133613) Sensor Driver: No Item[0m
+[0;32mI (135633) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (135633) Sensor Driver: No Item[0m
+[0;32mI (137653) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (137653) Sensor Driver: No Item[0m
+[0;32mI (139673) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (139673) Sensor Driver: No Item[0m
+[0;32mI (141693) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (141693) Sensor Driver: No Item[0m
+[0;32mI (143713) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (143713) Sensor Driver: No Item[0m
+[0;32mI (145733) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (145733) Sensor Driver: Have Items[0m
+[0;32mI (147753) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (147753) Sensor Driver: No Item[0m
+[0;32mI (149773) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (149773) Sensor Driver: No Item[0m
+[0;32mI (151793) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (151793) Sensor Driver: No Item[0m
+[0;32mI (153813) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (153813) Sensor Driver: No Item[0m
+[0;32mI (155833) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (155833) Sensor Driver: No Item[0m
+[0;32mI (157853) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (157853) Sensor Driver: No Item[0m
+[0;32mI (159873) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (159873) Sensor Driver: No Item[0m
+[0;32mI (161893) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (161893) Sensor Driver: Have Items[0m
+[0;32mI (163913) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (163913) Sensor Driver: Have Items[0m
+[0;32mI (165933) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (165933) Sensor Driver: Have Items[0m
+[0;32mI (167953) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (167953) Sensor Driver: No Item[0m
+[0;32mI (169973) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (169973) Sensor Driver: No Item[0m
+[0;32mI (171993) Sensor test: Humidity: 74.00% Temperature: 26.00°C[0m
+[0;32mI (171993) Sensor Driver: No Item[0m
+[0;32mI (174013) Sensor test: Humidity: 74.00% Temperature: 26.00°C[0m
+[0;32mI (174013) Sensor Driver: No Item[0m
+[0;32mI (176033) Sensor test: Humidity: 74.00% Temperature: 26.00°C[0m
+[0;32mI (176033) Sensor Driver: Have Items[0m
+[0;32mI (178053) Sensor test: Humidity: 74.00% Temperature: 26.00°C[0m
+[0;32mI (178053) Sensor Driver: Have Items[0m
+[0;32mI (180073) Sensor test: Humidity: 74.00% Temperature: 26.00°C[0m
+[0;32mI (180073) Sensor Driver: Have Items[0m
+[0;32mI (182093) Sensor test: Humidity: 74.00% Temperature: 26.00°C[0m
+[0;32mI (182093) Sensor Driver: Have Items[0m
+[0;32mI (184113) Sensor test: Humidity: 74.00% Temperature: 26.00°C[0m
+[0;32mI (184113) Sensor Driver: Have Items[0m
+[0;32mI (186133) Sensor test: Humidity: 74.00% Temperature: 26.00°C[0m
+[0;32mI (186133) Sensor Driver: Have Items[0m
+[0;32mI (188153) Sensor test: Humidity: 74.00% Temperature: 26.00°C[0m
+[0;32mI (188153) Sensor Driver: Have Items[0m
+[0;32mI (190173) Sensor test: Humidity: 74.00% Temperature: 26.00°C[0m
+[0;32mI (190173) Sensor Driver: Have Items[0m
+[0;32mI (192193) Sensor test: Humidity: 74.00% Temperature: 26.00°C[0m
+[0;32mI (192193) Sensor Driver: Have Items[0m
+[0;32mI (194213) Sensor test: Humidity: 74.00% Temperature: 26.00°C[0m
+[0;32mI (194213) Sensor Driver: No Item[0m
+[0;32mI (196233) Sensor test: Humidity: 74.00% Temperature: 26.00°C[0m
+[0;32mI (196233) Sensor Driver: No Item[0m
+[0;32mI (198253) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (198253) Sensor Driver: No Item[0m
+[0;32mI (200273) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (200273) Sensor Driver: No Item[0m
+[0;32mI (202293) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (202293) Sensor Driver: No Item[0m
+[0;32mI (204313) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (204313) Sensor Driver: No Item[0m
+[0;32mI (206333) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (206333) Sensor Driver: No Item[0m
+[0;32mI (208353) Sensor test: Humidity: 73.00% Temperature: 26.00°C[0m
+[0;32mI (208353) Sensor Driver: No Item[0m
+[0;32mI (210373) Sensor test: Humidity: 72.00% Temperature: 26.00°C[0m
+[0;32mI (210373) Sensor Driver: No Item[0m
+[0;32mI (212393) Sensor test: Humidity: 72.00% Temperature: 26.00°C[0m
+[0;32mI (212393) Sensor Driver: No Item[0m
+[0;32mI (214413) Sensor test: Humidity: 72.00% Temperature: 26.00°C[0m
+[0;32mI (214413) Sensor Driver: No Item[0m
+[0;32mI (216433) Sensor test: Humidity: 72.00% Temperature: 26.00°C[0m
+[0;32mI (216433) Sensor Driver: No Item[0m
+[0;32mI (218453) Sensor test: Humidity: 72.00% Temperature: 26.00°C[0m
+[0;32mI (218453) Sensor Driver: No Item[0m
+[0;32mI (220473) Sensor test: Humidity: 72.00% Temperature: 26.00°C[0m
+[0;32mI (220473) Sensor Driver: No Item[0m
+[0;32mI (222493) Sensor test: Humidity: 72.00% Temperature: 26.00°C[0m
+[0;32mI (222493) Sensor Driver: No Item[0m
+[0;32mI (224513) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (224513) Sensor Driver: No Item[0m
+[0;32mI (226533) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (226533) Sensor Driver: No Item[0m
+[0;32mI (228553) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (228553) Sensor Driver: No Item[0m
+[0;32mI (230573) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (230573) Sensor Driver: No Item[0m
+[0;32mI (232593) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (232593) Sensor Driver: No Item[0m
+[0;32mI (234613) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (234613) Sensor Driver: No Item[0m
+[0;32mI (236633) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (236633) Sensor Driver: No Item[0m
+[0;32mI (238653) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (238653) Sensor Driver: No Item[0m
+[0;32mI (240673) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (240673) Sensor Driver: No Item[0m
+[0;32mI (242693) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (242693) Sensor Driver: No Item[0m
+[0;32mI (244713) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (244713) Sensor Driver: No Item[0m
+[0;32mI (246733) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (246733) Sensor Driver: Have Items[0m
+[0;32mI (248753) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (248753) Sensor Driver: Have Items[0m
+[0;32mI (250773) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (250773) Sensor Driver: No Item[0m
+[0;32mI (252793) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (252793) Sensor Driver: No Item[0m
+[0;32mI (254813) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (254813) Sensor Driver: No Item[0m
+[0;32mI (256833) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (256833) Sensor Driver: No Item[0m
+[0;32mI (258853) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (258853) Sensor Driver: Have Items[0m
+[0;32mI (260873) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (260873) Sensor Driver: Have Items[0m
+[0;32mI (262893) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (262893) Sensor Driver: Have Items[0m
+[0;32mI (264913) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (264913) Sensor Driver: Have Items[0m
+[0;32mI (266933) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (266933) Sensor Driver: Have Items[0m
+[0;32mI (268953) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (268953) Sensor Driver: Have Items[0m
+[0;32mI (270973) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (270973) Sensor Driver: No Item[0m
+[0;32mI (272993) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (272993) Sensor Driver: Have Items[0m
+[0;32mI (275013) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (275013) Sensor Driver: Have Items[0m
+[0;32mI (277033) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (277033) Sensor Driver: No Item[0m
+[0;32mI (279053) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (279053) Sensor Driver: No Item[0m
+[0;32mI (281073) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (281073) Sensor Driver: Have Items[0m
+[0;32mI (283093) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (283093) Sensor Driver: Have Items[0m
+[0;32mI (285113) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (285113) Sensor Driver: Have Items[0m
+[0;32mI (287133) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (287133) Sensor Driver: Have Items[0m
+[0;32mI (289153) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (289153) Sensor Driver: Have Items[0m
+[0;32mI (291173) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (291173) Sensor Driver: Have Items[0m
+[0;32mI (293193) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (293193) Sensor Driver: Have Items[0m
+[0;32mI (295213) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (295213) Sensor Driver: No Item[0m
+[0;32mI (297233) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (297233) Sensor Driver: No Item[0m
+[0;32mI (299253) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (299253) Sensor Driver: No Item[0m
+[0;32mI (301273) Sensor test: Humidity: 71.00% Temperature: 26.00°C[0m
+[0;32mI (301273) Sensor Driver: No Item[0m

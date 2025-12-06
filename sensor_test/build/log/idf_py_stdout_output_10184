@@ -1,0 +1,145 @@
+Command: C:\Users\ASUS\.espressif\python_env\idf5.5_py3.10_env\Scripts\python.exe E:\esp-idf-v5.5.1\tools/idf_monitor.py -p COM6 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\esp-idf\examples\get-started\book-esp32c3-iot-projects-main\device_firmware\htn\sensor_test\build\sensor_test.elf E:\esp-idf\examples\get-started\book-esp32c3-iot-projects-main\device_firmware\htn\sensor_test\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ASUS\.espressif\python_env\idf5.5_py3.10_env\Scripts\python.exe' 'E:\esp-idf-v5.5.1\tools\idf.py' '-p' 'COM6'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x2fd0
+entry 0x403cbf1a
+[0;32mI (30) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (30) boot: compile time Dec  5 2025 10:41:29[0m
+[0;32mI (30) boot: chip revision: v0.3[0m
+[0;32mI (30) boot: efuse block revision: v1.1[0m
+[0;32mI (34) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (38) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c3: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=091cch ( 37324) map[0m
+[0;32mI (95) esp_image: segment 1: paddr=000191f4 vaddr=3fc8bc00 size=013a0h (  5024) load[0m
+[0;32mI (97) esp_image: segment 2: paddr=0001a59c vaddr=40380000 size=05a7ch ( 23164) load[0m
+[0;32mI (108) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=178a0h ( 96416) map[0m
+[0;32mI (127) esp_image: segment 4: paddr=000378c8 vaddr=40385a7c size=06040h ( 24640) load[0m
+[0;32mI (131) esp_image: segment 5: paddr=0003d910 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (135) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (136) boot: Disabling RNG early entropy source...[0m
+[0;32mI (152) cpu_start: Unicore app[0m
+[0;32mI (160) cpu_start: Pro cpu start user code[0m
+[0;32mI (160) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (160) app_init: Application information:[0m
+[0;32mI (160) app_init: Project name:     sensor_test[0m
+[0;32mI (164) app_init: App version:      1[0m
+[0;32mI (168) app_init: Compile time:     Dec  5 2025 10:37:00[0m
+[0;32mI (173) app_init: ELF file SHA256:  defd701cc...[0m
+[0;32mI (177) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (181) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (185) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (189) efuse_init: Chip rev:         v0.3[0m
+[0;32mI (193) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (199) heap_init: At 3FC8DE60 len 000321A0 (200 KiB): RAM[0m
+[0;32mI (204) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (210) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (216) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (222) spi_flash: detected chip: generic[0m
+[0;32mI (225) spi_flash: flash io: dio[0m
+[0;33mW (228) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (240) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (247) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (253) main_task: Started on CPU0[0m
+[0;32mI (263) main_task: Calling app_main()[0m
+[0;32mI (263) Sensor Driver: DHT11 initialized on GPIO 2[0m
+[0;32mI (263) Sensor Driver: PIR sensor initialized on GPIO 3[0m
+[0;32mI (273) Sensor test: Initialize all sensors success[0m
+[1;31mE (293) Sensor Driver: Phase 'B' timeout[0m
+[1;31mE (293) Sensor Driver: Phase 'D' timeout[0m
+[1;31mE (293) Sensor Driver: High duration timeout[0m
+[1;31mE (293) Sensor Driver: High duration timeout[0m
+[1;31mE (293) Sensor Driver: High duration timeout[0m
+[1;31mE (303) Sensor Driver: High duration timeout[0m
+[1;31mE (303) Sensor Driver: High duration timeout[0m
+[1;31mE (313) Sensor Driver: High duration timeout[0m
+[1;31mE (313) Sensor Driver: High duration timeout[0m
+[1;31mE (313) Sensor Driver: High duration timeout[0m
+[1;31mE (323) Sensor Driver: High duration timeout[0m
+[1;31mE (323) Sensor Driver: High duration timeout[0m
+[1;31mE (333) Sensor Driver: High duration timeout[0m
+[1;31mE (333) Sensor Driver: High duration timeout[0m
+[1;31mE (333) Sensor Driver: High duration timeout[0m
+[1;31mE (343) Sensor Driver: High duration timeout[0m
+[1;31mE (343) Sensor Driver: High duration timeout[0m
+[1;31mE (353) Sensor Driver: High duration timeout[0m
+[1;31mE (353) Sensor Driver: High duration timeout[0m
+[1;31mE (353) Sensor Driver: High duration timeout[0m
+[1;31mE (363) Sensor Driver: High duration timeout[0m
+[1;31mE (363) Sensor Driver: High duration timeout[0m
+[1;31mE (373) Sensor Driver: High duration timeout[0m
+[1;31mE (373) Sensor Driver: High duration timeout[0m
+[1;31mE (373) Sensor Driver: High duration timeout[0m
+[1;31mE (383) Sensor Driver: High duration timeout[0m
+[1;31mE (383) Sensor Driver: High duration timeout[0m
+[1;31mE (393) Sensor Driver: High duration timeout[0m
+[1;31mE (393) Sensor Driver: High duration timeout[0m
+[1;31mE (393) Sensor Driver: High duration timeout[0m
+[1;31mE (403) Sensor Driver: High duration timeout[0m
+[1;31mE (403) Sensor Driver: High duration timeout[0m
+[1;31mE (413) Sensor Driver: High duration timeout[0m
+[1;31mE (413) Sensor Driver: High duration timeout[0m
+[1;31mE (413) Sensor Driver: High duration timeout[0m
+[1;31mE (423) Sensor Driver: High duration timeout[0m
+[1;31mE (423) Sensor Driver: High duration timeout[0m
+[1;31mE (433) Sensor Driver: High duration timeout[0m
+[1;31mE (433) Sensor Driver: High duration timeout[0m
+[1;31mE (433) Sensor Driver: High duration timeout[0m
+[1;31mE (443) Sensor Driver: High duration timeout[0m
+[1;31mE (443) Sensor Driver: High duration timeout[0m
+[0;32mI (453) Sensor test: Humidity: 0.00% Temperature: 0.00°C[0m
+[1;31mE (2473) Sensor Driver: Phase 'B' timeout[0m
+[1;31mE (2473) Sensor Driver: Phase 'D' timeout[0m
+[1;31mE (2473) Sensor Driver: High duration timeout[0m
+[1;31mE (2473) Sensor Driver: High duration timeout[0m
+[1;31mE (2473) Sensor Driver: High duration timeout[0m
+[1;31mE (2473) Sensor Driver: High duration timeout[0m
+[1;31mE (2483) Sensor Driver: High duration timeout[0m
+[1;31mE (2483) Sensor Driver: High duration timeout[0m
+[1;31mE (2493) Sensor Driver: High duration timeout[0m
+[1;31mE (2493) Sensor Driver: High duration timeout[0m
+[1;31mE (2493) Sensor Driver: High duration timeout[0m
+[1;31mE (2503) Sensor Driver: High duration timeout[0m
+[1;31mE (2503) Sensor Driver: High duration timeout[0m
+[1;31mE (2513) Sensor Driver: High duration timeout[0m
+[1;31mE (2513) Sensor Driver: High duration timeout[0m
+[1;31mE (2513) Sensor Driver: High duration timeout[0m
+[1;31mE (2523) Sensor Driver: High duration timeout[0m
+[1;31mE (2523) Sensor Driver: High duration timeout[0m
+[1;31mE (2533) Sensor Driver: High duration timeout[0m
+[1;31mE (2533) Sensor Driver: High duration timeout[0m
+[1;31mE (2533) Sensor Driver: High duration timeout[0m
+[1;31mE (2543) Sensor Driver: High duration timeout[0m
+[1;31mE (2543) Sensor Driver: High duration timeout[0m
+[1;31mE (2553) Sensor Driver: High duration timeout[0m
+[1;31mE (2553) Sensor Driver: High duration timeout[0m
+[1;31mE (2563) Sensor Driver: High duration timeout[0m
+[1;31mE (2563) Sensor Driver: High duration timeout[0m
+[1;31mE (2563) Sensor Driver: High duration timeout[0m
+[1;31mE (2573) Sensor Driver: High duration timeout[0m
+[1;31mE (2573) Sensor Driver: High duration timeout[0m
+[1;31mE (2583) Sensor Driver: High duration timeout[0m
+[1;31mE (2583) Sensor Driver: High duration timeout[0m
+[1;31mE (2583) Sensor Driver: High duration timeout[0m
+[1;31mE (2593) Sensor Driver: High duration timeout[0m
+[1;31mE (2593) Sensor Driver: High duration timeout[0m
+[1;31mE (2603) Sensor Driver: High duration timeout[0m
+[1;31mE (2603) Sensor Driver: High duration timeout[0m
+[1;31mE (2603) Sensor Driver: High duration timeout[0m
+[1;31mE (2613) Sensor Driver: High duration timeout[0m
+[1;31mE (2613) Sensor Driver: High duration timeout[0m
+[1;31mE (2623) Sensor Driver: High duration timeout[0m
+[1;31mE (2623) Sensor Driver: High duration timeout[0m
+[0;32mI (2623) Sensor test: Humidity: 0.00% Temperature: 0.00°C[0m

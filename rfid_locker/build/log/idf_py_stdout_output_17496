@@ -1,0 +1,74 @@
+Command: ninja all
+[1/86] Building C object esp-idf/rfid_driver/CMakeFiles/__idf_rfid_driver.dir/rfid_driver.c.obj
+FAILED: esp-idf/rfid_driver/CMakeFiles/__idf_rfid_driver.dir/rfid_driver.c.obj 
+ccache C:\Users\ASUS\.espressif\tools\riscv32-esp-elf\esp-14.2.0_20241119\riscv32-esp-elf\bin\riscv32-esp-elf-gcc.exe -DESP_PLATFORM -DIDF_VER=\"v5.5.1\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -IE:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/build/config -IE:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/components/rfid_driver -IE:/esp-idf-v5.5.1/components/newlib/platform_include -IE:/esp-idf-v5.5.1/components/freertos/config/include -IE:/esp-idf-v5.5.1/components/freertos/config/include/freertos -IE:/esp-idf-v5.5.1/components/freertos/config/riscv/include -IE:/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/include -IE:/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/portable/riscv/include -IE:/esp-idf-v5.5.1/components/freertos/FreeRTOS-Kernel/portable/riscv/include/freertos -IE:/esp-idf-v5.5.1/components/freertos/esp_additions/include -IE:/esp-idf-v5.5.1/components/esp_hw_support/include -IE:/esp-idf-v5.5.1/components/esp_hw_support/include/soc -IE:/esp-idf-v5.5.1/components/esp_hw_support/include/soc/esp32c3 -IE:/esp-idf-v5.5.1/components/esp_hw_support/dma/include -IE:/esp-idf-v5.5.1/components/esp_hw_support/ldo/include -IE:/esp-idf-v5.5.1/components/esp_hw_support/debug_probe/include -IE:/esp-idf-v5.5.1/components/esp_hw_support/mspi_timing_tuning/include -IE:/esp-idf-v5.5.1/components/esp_hw_support/mspi_timing_tuning/tuning_scheme_impl/include -IE:/esp-idf-v5.5.1/components/esp_hw_support/power_supply/include -IE:/esp-idf-v5.5.1/components/esp_hw_support/port/esp32c3/. -IE:/esp-idf-v5.5.1/components/esp_hw_support/port/esp32c3/include -IE:/esp-idf-v5.5.1/components/heap/include -IE:/esp-idf-v5.5.1/components/heap/tlsf -IE:/esp-idf-v5.5.1/components/log/include -IE:/esp-idf-v5.5.1/components/soc/include -IE:/esp-idf-v5.5.1/components/soc/esp32c3 -IE:/esp-idf-v5.5.1/components/soc/esp32c3/include -IE:/esp-idf-v5.5.1/components/soc/esp32c3/register -IE:/esp-idf-v5.5.1/components/hal/platform_port/include -IE:/esp-idf-v5.5.1/components/hal/esp32c3/include -IE:/esp-idf-v5.5.1/components/hal/include -IE:/esp-idf-v5.5.1/components/esp_rom/include -IE:/esp-idf-v5.5.1/components/esp_rom/esp32c3/include -IE:/esp-idf-v5.5.1/components/esp_rom/esp32c3/include/esp32c3 -IE:/esp-idf-v5.5.1/components/esp_rom/esp32c3 -IE:/esp-idf-v5.5.1/components/esp_common/include -IE:/esp-idf-v5.5.1/components/esp_system/include -IE:/esp-idf-v5.5.1/components/esp_system/port/soc -IE:/esp-idf-v5.5.1/components/esp_system/port/include/riscv -IE:/esp-idf-v5.5.1/components/esp_system/port/include/private -IE:/esp-idf-v5.5.1/components/riscv/include -IE:/esp-idf-v5.5.1/components/lwip/include -IE:/esp-idf-v5.5.1/components/lwip/include/apps -IE:/esp-idf-v5.5.1/components/lwip/include/apps/sntp -IE:/esp-idf-v5.5.1/components/lwip/lwip/src/include -IE:/esp-idf-v5.5.1/components/lwip/port/include -IE:/esp-idf-v5.5.1/components/lwip/port/freertos/include -IE:/esp-idf-v5.5.1/components/lwip/port/esp32xx/include -IE:/esp-idf-v5.5.1/components/lwip/port/esp32xx/include/arch -IE:/esp-idf-v5.5.1/components/lwip/port/esp32xx/include/sys -IE:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/managed_components/abobija__rc522/include -IE:/esp-idf-v5.5.1/components/esp_event/include -IE:/esp-idf-v5.5.1/components/driver/deprecated -IE:/esp-idf-v5.5.1/components/driver/i2c/include -IE:/esp-idf-v5.5.1/components/driver/touch_sensor/include -IE:/esp-idf-v5.5.1/components/driver/twai/include -IE:/esp-idf-v5.5.1/components/esp_pm/include -IE:/esp-idf-v5.5.1/components/esp_ringbuf/include -IE:/esp-idf-v5.5.1/components/esp_driver_gpio/include -IE:/esp-idf-v5.5.1/components/esp_driver_pcnt/include -IE:/esp-idf-v5.5.1/components/esp_driver_gptimer/include -IE:/esp-idf-v5.5.1/components/esp_driver_spi/include -IE:/esp-idf-v5.5.1/components/esp_driver_mcpwm/include -IE:/esp-idf-v5.5.1/components/esp_driver_ana_cmpr/include -IE:/esp-idf-v5.5.1/components/esp_driver_i2s/include -IE:/esp-idf-v5.5.1/components/esp_driver_sdmmc/include -IE:/esp-idf-v5.5.1/components/sdmmc/include -IE:/esp-idf-v5.5.1/components/esp_driver_sdspi/include -IE:/esp-idf-v5.5.1/components/esp_driver_sdio/include -IE:/esp-idf-v5.5.1/components/esp_driver_dac/include -IE:/esp-idf-v5.5.1/components/esp_driver_rmt/include -IE:/esp-idf-v5.5.1/components/esp_driver_tsens/include -IE:/esp-idf-v5.5.1/components/esp_driver_sdm/include -IE:/esp-idf-v5.5.1/components/esp_driver_i2c/include -IE:/esp-idf-v5.5.1/components/esp_driver_uart/include -IE:/esp-idf-v5.5.1/components/vfs/include -IE:/esp-idf-v5.5.1/components/esp_driver_ledc/include -IE:/esp-idf-v5.5.1/components/esp_driver_parlio/include -IE:/esp-idf-v5.5.1/components/esp_driver_usb_serial_jtag/include -IE:/esp-idf-v5.5.1/components/esp_driver_twai/include -march=rv32imc_zicsr_zifencei  -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror=all -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-error=extra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -nostartfiles -Og -fno-shrink-wrap -fmacro-prefix-map=E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker=. -fmacro-prefix-map=E:/esp-idf-v5.5.1=/IDF -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -std=gnu17 -Wno-old-style-declaration -MD -MT esp-idf/rfid_driver/CMakeFiles/__idf_rfid_driver.dir/rfid_driver.c.obj -MF esp-idf\rfid_driver\CMakeFiles\__idf_rfid_driver.dir\rfid_driver.c.obj.d -o esp-idf/rfid_driver/CMakeFiles/__idf_rfid_driver.dir/rfid_driver.c.obj -c E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/components/rfid_driver/rfid_driver.c
+E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/components/rfid_driver/rfid_driver.c:6:11: error: conflicting types for 'rfid_init'; have 'esp_err_t(struct rc522 **, struct rc522_driver_handle **, void *)' {aka 'int(struct rc522 **, struct rc522_driver_handle **, void *)'}
+    6 | esp_err_t rfid_init(rc522_handle_t* scanner, rc522_driver_handle_t* driver, void* handler){
+      |           ^~~~~~~~~
+In file included from E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/components/rfid_driver/rfid_driver.c:2:
+E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/components/rfid_driver/rfid_driver.h:19:11: note: previous declaration of 'rfid_init' with type 'esp_err_t(struct rc522 **, void *)' {aka 'int(struct rc522 **, void *)'}
+   19 | esp_err_t rfid_init(rc522_handle_t* scanner, void* handler);
+      |           ^~~~~~~~~
+E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/components/rfid_driver/rfid_driver.c: In function 'rfid_init':
+E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/components/rfid_driver/rfid_driver.c:11:20: error: 'SPI3_HOST' undeclared (first use in this function); did you mean 'SPI2_HOST'?
+   11 |         .host_id = SPI3_HOST,
+      |                    ^~~~~~~~~
+      |                    SPI2_HOST
+E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/components/rfid_driver/rfid_driver.c:11:20: note: each undeclared identifier is reported only once for each function it appears in
+E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/components/rfid_driver/rfid_driver.c:13:28: error: 'RC522_SPI_BUS_GPIO_MISO' undeclared (first use in this function); did you mean 'RC522_SPI_GPIO_MISO'?
+   13 |             .miso_io_num = RC522_SPI_BUS_GPIO_MISO,
+      |                            ^~~~~~~~~~~~~~~~~~~~~~~
+      |                            RC522_SPI_GPIO_MISO
+E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/components/rfid_driver/rfid_driver.c:14:28: error: 'RC522_SPI_BUS_GPIO_MOSI' undeclared (first use in this function); did you mean 'RC522_SPI_GPIO_MOSI'?
+   14 |             .mosi_io_num = RC522_SPI_BUS_GPIO_MOSI,
+      |                            ^~~~~~~~~~~~~~~~~~~~~~~
+      |                            RC522_SPI_GPIO_MOSI
+E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/components/rfid_driver/rfid_driver.c:15:28: error: 'RC522_SPI_BUS_GPIO_SCLK' undeclared (first use in this function); did you mean 'RC522_SPI_GPIO_SCK'?
+   15 |             .sclk_io_num = RC522_SPI_BUS_GPIO_SCLK,
+      |                            ^~~~~~~~~~~~~~~~~~~~~~~
+      |                            RC522_SPI_GPIO_SCK
+E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/components/rfid_driver/rfid_driver.c:18:29: error: 'RC522_SPI_SCANNER_GPIO_SDA' undeclared (first use in this function); did you mean 'RC522_SPI_GPIO_SDA'?
+   18 |             .spics_io_num = RC522_SPI_SCANNER_GPIO_SDA,
+      |                             ^~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                             RC522_SPI_GPIO_SDA
+E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/components/rfid_driver/rfid_driver.c:28:32: error: passing argument 1 of 'rc522_driver_install' from incompatible pointer type [-Wincompatible-pointer-types]
+   28 |     ret = rc522_driver_install(driver);
+      |                                ^~~~~~
+      |                                |
+      |                                struct rc522_driver_handle **
+In file included from E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/managed_components/abobija__rc522/include/rc522_types.h:7,
+                 from E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/managed_components/abobija__rc522/include/rc522.h:3,
+                 from E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/components/rfid_driver/rfid_driver.h:9:
+E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/managed_components/abobija__rc522/include/rc522_driver.h:9:60: note: expected 'rc522_driver_handle_t' {aka 'struct rc522_driver_handle * const'} but argument is of type 'struct rc522_driver_handle **'
+    9 | esp_err_t rc522_driver_install(const rc522_driver_handle_t driver);
+      |                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~
+E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/components/rfid_driver/rfid_driver.c:35:19: error: initialization of 'struct rc522_driver_handle *' from incompatible pointer type 'struct rc522_driver_handle **' [-Wincompatible-pointer-types]
+   35 |         .driver = driver,
+      |                   ^~~~~~
+E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/components/rfid_driver/rfid_driver.c:35:19: note: (near initialization for 'scanner_config.driver')
+E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/components/rfid_driver/rfid_driver.c:43:33: error: passing argument 1 of 'rc522_register_events' from incompatible pointer type [-Wincompatible-pointer-types]
+   43 |     ret = rc522_register_events(scanner, RC522_EVENT_ANY, handler, NULL);
+      |                                 ^~~~~~~
+      |                                 |
+      |                                 struct rc522 **
+E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/managed_components/abobija__rc522/include/rc522.h:14:26: note: expected 'rc522_handle_t' {aka 'struct rc522 * const'} but argument is of type 'struct rc522 **'
+   14 |     const rc522_handle_t rc522, rc522_event_t event, esp_event_handler_t event_handler, void *event_handler_arg);
+      |     ~~~~~~~~~~~~~~~~~~~~~^~~~~
+E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/components/rfid_driver/rfid_driver.c:48:23: error: passing argument 1 of 'rc522_start' from incompatible pointer type [-Wincompatible-pointer-types]
+   48 |     ret = rc522_start(scanner);     // Start rfid_task
+      |                       ^~~~~~~
+      |                       |
+      |                       struct rc522 **
+E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/rfid_locker/managed_components/abobija__rc522/include/rc522.h:18:38: note: expected 'rc522_handle_t' {aka 'struct rc522 *'} but argument is of type 'struct rc522 **'
+   18 | esp_err_t rc522_start(rc522_handle_t rc522);
+      |                       ~~~~~~~~~~~~~~~^~~~~
+[2/86] Building C object esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/i2c/esp_lcd_panel_io_i2c_v2.c.obj
+[3/86] Building C object esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/src/esp_lcd_common.c.obj
+[4/86] Building C object esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/src/esp_lcd_panel_io.c.obj
+[5/86] Building C object esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/src/esp_lcd_panel_ssd1306.c.obj
+[6/86] Building C object esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/src/esp_lcd_panel_ops.c.obj
+[7/86] Building C object esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/src/esp_lcd_panel_st7789.c.obj
+[8/86] Building C object esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/i2c/esp_lcd_panel_io_i2c_v1.c.obj
+[9/86] Building C object esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/src/esp_lcd_panel_nt35510.c.obj
+[10/86] Building C object esp-idf/esp_lcd/CMakeFiles/__idf_esp_lcd.dir/spi/esp_lcd_panel_io_spi.c.obj
+ninja: build stopped: subcommand failed.

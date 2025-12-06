@@ -1,0 +1,37 @@
+Command: C:\Users\ASUS\.espressif\python_env\idf5.5_py3.10_env\Scripts\python.exe E:\esp-idf-v5.5.1\tools/idf_monitor.py -p COM6 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\esp-idf\examples\get-started\book-esp32c3-iot-projects-main\device_firmware\htn\rfid_locker\build\rfid_locker.elf E:\esp-idf\examples\get-started\book-esp32c3-iot-projects-main\device_firmware\htn\rfid_locker\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ASUS\.espressif\python_env\idf5.5_py3.10_env\Scripts\python.exe' 'E:\esp-idf-v5.5.1\tools\idf.py'
+[0;33m--- Warning: GDB cannot open serial ports accessed as COMx[0m
+[0;33m--- Using \\.\COM6 instead...[0m
+[0;33m--- esp-idf-monitor 1.8.0 on \\.\COM6 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x403cbf10: [0;33mesp_bootloader_get_description[0m[0m at [0;32mE:/esp-idf-v5.5.1/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x403ce710: [0;33mesp_flash_encryption_enabled[0m[0m at [0;32mE:/esp-idf-v5.5.1/components/bootloader_support/src/flash_encrypt.c[0m[0m:[1;31m89[0m
+[0m--- 0x403cbf1a: [0;33mcall_start_cpu0[0m[0m at [0;32mE:/esp-idf-v5.5.1/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m--- 0x40380862: [0;33mheap_caps_aligned_alloc_base[0m[0m at [0;32mE:/esp-idf-v5.5.1/components/heap/heap_caps_base.c[0m[0m:[1;31m105[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x40380874: [0;33mheap_caps_aligned_alloc_base[0m[0m at [0;32mE:/esp-idf-v5.5.1/components/heap/heap_caps_base.c[0m[0m:[1;31m109[0m
+[0m--- 0x40380946: [0;33mheap_caps_malloc_base[0m[0m at [0;32mE:/esp-idf-v5.5.1/components/heap/heap_caps_base.c[0m[0m:[1;31m203[0m
+[0m--- 0x4201b5ee: [0;33mi2c_master_write_to_device[0m[0m at [0;32mE:/esp-idf-v5.5.1/components/driver/i2c/i2c.c[0m[0m:[1;31m1052[0m
+[0m--- 0x40380001: [0;33m_vector_table[0m[0m at [0;32mE:/esp-idf-v5.5.1/components/riscv/vectors_intc.S[0m[0m:[1;31m54[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\esp-idf\\examples\\get-started\\book-esp32c3-iot-projects-main\\device_firmware\\htn\\rfid_locker\\build\\rfid_locker.elf', '-ex', 'add-symbol-file E:\\esp-idf\\examples\\get-started\\book-esp32c3-iot-projects-main\\device_firmware\\htn\\rfid_locker\\build\\bootloader\\bootloader.elf', '-ex', 'target remote | "C:\\Users\\ASUS\\.espressif\\python_env\\idf5.5_py3.10_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c3 "C:\\Users\\ASUS\\AppData\\Local\\Temp\\tmp1gjnhbc_"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "E:esp-idfexamplesget-startedbook-esp32c3-iot-projects-maindevice_firmwarehtnrfid_lockerbuildbootloaderbootloader.elf"\r\nE:esp-idfexamplesget-startedbook-esp32c3-iot-projects-maindevice_firmwarehtnrfid_lockerbuildbootloaderbootloader.elf: No such file or directory.\r\nerror starting child process \'C:\\Users\\ASUS\\.espressif\\python_env\\idf5.5_py3.10_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c3 C:\\Users\\ASUS\\AppData\\Local\\Temp\\tmp1gjnhbc_\': CreateProcess: No such file or directory\r\nNo stack.\r\n'
+
+[0m
+[0m--- 0x40387154: [0;33mesp_restart_noos[0m[0m at [0;32mE:/esp-idf-v5.5.1/components/esp_system/port/soc/esp32c3/system_internal.c[0m[0m:[1;31m115[0m
+[0m--- 0x403cbf10: [0;33mesp_bootloader_get_description[0m[0m at [0;32mE:/esp-idf-v5.5.1/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x403ce710: [0;33mesp_flash_encryption_enabled[0m[0m at [0;32mE:/esp-idf-v5.5.1/components/bootloader_support/src/flash_encrypt.c[0m[0m:[1;31m89[0m
+[0m--- 0x403cbf1a: [0;33mcall_start_cpu0[0m[0m at [0;32mE:/esp-idf-v5.5.1/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m--- 0x40380862: [0;33mheap_caps_aligned_alloc_base[0m[0m at [0;32mE:/esp-idf-v5.5.1/components/heap/heap_caps_base.c[0m[0m:[1;31m105[0m
+[0;33m--- Stack dump detected[0m
+[0m--- 0x40380874: [0;33mheap_caps_aligned_alloc_base[0m[0m at [0;32mE:/esp-idf-v5.5.1/components/heap/heap_caps_base.c[0m[0m:[1;31m109[0m
+[0m--- 0x40380946: [0;33mheap_caps_malloc_base[0m[0m at [0;32mE:/esp-idf-v5.5.1/components/heap/heap_caps_base.c[0m[0m:[1;31m203[0m
+[0m--- 0x4201b5ee: [0;33mi2c_master_write_to_device[0m[0m at [0;32mE:/esp-idf-v5.5.1/components/driver/i2c/i2c.c[0m[0m:[1;31m1052[0m
+[0m--- 0x40380001: [0;33m_vector_table[0m[0m at [0;32mE:/esp-idf-v5.5.1/components/riscv/vectors_intc.S[0m[0m:[1;31m54[0m
+[0;33m--- Warning: Failed to run gdb_panic_server.py script: Command '['riscv32-esp-elf-gdb', '--batch', '-n', 'E:\\esp-idf\\examples\\get-started\\book-esp32c3-iot-projects-main\\device_firmware\\htn\\rfid_locker\\build\\rfid_locker.elf', '-ex', 'add-symbol-file E:\\esp-idf\\examples\\get-started\\book-esp32c3-iot-projects-main\\device_firmware\\htn\\rfid_locker\\build\\bootloader\\bootloader.elf', '-ex', 'target remote | "C:\\Users\\ASUS\\.espressif\\python_env\\idf5.5_py3.10_env\\Scripts\\python.exe" -m esp_idf_panic_decoder --target esp32c3 "C:\\Users\\ASUS\\AppData\\Local\\Temp\\tmps421bkk_"', '-ex', 'bt']' returned non-zero exit status 1.
+--- Warning: b'add symbol table from file "E:esp-idfexamplesget-startedbook-esp32c3-iot-projects-maindevice_firmwarehtnrfid_lockerbuildbootloaderbootloader.elf"\r\nE:esp-idfexamplesget-startedbook-esp32c3-iot-projects-maindevice_firmwarehtnrfid_lockerbuildbootloaderbootloader.elf: No such file or directory.\r\nerror starting child process \'C:\\Users\\ASUS\\.espressif\\python_env\\idf5.5_py3.10_env\\Scripts\\python.exe -m esp_idf_panic_decoder --target esp32c3 C:\\Users\\ASUS\\AppData\\Local\\Temp\\tmps421bkk_\': CreateProcess: No such file or directory\r\nNo stack.\r\n'
+
+[0m
+[0m--- 0x40387154: [0;33mesp_restart_noos[0m[0m at [0;32mE:/esp-idf-v5.5.1/components/esp_system/port/soc/esp32c3/system_internal.c[0m[0m:[1;31m115[0m
+[0m--- 0x403cbf10: [0;33mesp_bootloader_get_description[0m[0m at [0;32mE:/esp-idf-v5.5.1/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m39[0m
+[0m--- 0x403ce710: [0;33mesp_flash_encryption_enabled[0m[0m at [0;32mE:/esp-idf-v5.5.1/components/bootloader_support/src/flash_encrypt.c[0m[0m:[1;31m89[0m
+[0m--- 0x403cbf1a: [0;33mcall_start_cpu0[0m[0m at [0;32mE:/esp-idf-v5.5.1/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m

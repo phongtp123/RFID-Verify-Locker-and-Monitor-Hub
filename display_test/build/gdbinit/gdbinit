@@ -1,0 +1,2 @@
+source E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/display_test/build/gdbinit/symbols
+source E:/esp-idf/examples/get-started/book-esp32c3-iot-projects-main/device_firmware/htn/display_test/build/gdbinit/connect

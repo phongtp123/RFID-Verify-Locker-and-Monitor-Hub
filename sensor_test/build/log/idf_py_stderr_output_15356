@@ -1,0 +1,19 @@
+Command: C:\Users\ASUS\.espressif\python_env\idf5.5_py3.10_env\Scripts\python.exe E:\esp-idf-v5.5.1\tools/idf_monitor.py -p COM6 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\esp-idf\examples\get-started\book-esp32c3-iot-projects-main\device_firmware\htn\sensor_test\build\sensor_test.elf E:\esp-idf\examples\get-started\book-esp32c3-iot-projects-main\device_firmware\htn\sensor_test\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ASUS\.espressif\python_env\idf5.5_py3.10_env\Scripts\python.exe' 'E:\esp-idf-v5.5.1\tools\idf.py'
+[0;33m--- Warning: GDB cannot open serial ports accessed as COMx[0m
+[0;33m--- Using \\.\COM6 instead...[0m
+[0;33m--- esp-idf-monitor 1.8.0 on \\.\COM6 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0;33m--- To exit from IDF monitor please use "Ctrl+]". Alternatively, you can use Ctrl+T Ctrl+X to exit.[0m
+[0m
+Traceback (most recent call last):
+  File "E:\esp-idf-v5.5.1\tools\idf_monitor.py", line 11, in <module>
+    sys.exit(subprocess.run([sys.executable, '-m', 'esp_idf_monitor'] + sys.argv[1:]).returncode)
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 503, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 1141, in communicate
+    self.wait()
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 1204, in wait
+    return self._wait(timeout=timeout)
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 1485, in _wait
+    result = _winapi.WaitForSingleObject(self._handle,
+KeyboardInterrupt

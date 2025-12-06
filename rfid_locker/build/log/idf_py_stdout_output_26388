@@ -1,0 +1,204 @@
+Command: C:\Users\ASUS\.espressif\python_env\idf5.5_py3.10_env\Scripts\python.exe E:\esp-idf-v5.5.1\tools/idf_monitor.py -p COM6 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace E:\esp-idf\examples\get-started\book-esp32c3-iot-projects-main\device_firmware\htn\rfid_locker\build\rfid_locker.elf E:\esp-idf\examples\get-started\book-esp32c3-iot-projects-main\device_firmware\htn\rfid_locker\build\bootloader\bootloader.elf --force-color -m 'C:\Users\ASUS\.espressif\python_env\idf5.5_py3.10_env\Scripts\python.exe' 'E:\esp-idf-v5.5.1\tools\idf.py'
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x2fd0
+entry 0x403cbf1a
+[0;32mI (30) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (30) boot: compile time Dec  5 2025 14:00:38[0m
+[0;32mI (30) boot: chip revision: v0.3[0m
+[0;32mI (30) boot: efuse block revision: v1.1[0m
+[0;32mI (34) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (38) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32c3: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3c030020 size=0fd00h ( 64768) map[0m
+[0;32mI (99) esp_image: segment 1: paddr=0001fd28 vaddr=3fc92000 size=002f0h (   752) load[0m
+[0;32mI (100) esp_image: segment 2: paddr=00020020 vaddr=42000020 size=2d924h (186660) map[0m
+[0;32mI (133) esp_image: segment 3: paddr=0004d94c vaddr=3fc922f0 size=01588h (  5512) load[0m
+[0;32mI (135) esp_image: segment 4: paddr=0004eedc vaddr=40380000 size=11e7ch ( 73340) load[0m
+[0;32mI (151) esp_image: segment 5: paddr=00060d60 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (156) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (157) boot: Disabling RNG early entropy source...[0m
+[0;32mI (168) cpu_start: Unicore app[0m
+[0;32mI (177) cpu_start: Pro cpu start user code[0m
+[0;32mI (177) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (177) app_init: Application information:[0m
+[0;32mI (177) app_init: Project name:     rfid_locker[0m
+[0;32mI (181) app_init: App version:      1[0m
+[0;32mI (184) app_init: Compile time:     Dec  5 2025 14:00:53[0m
+[0;32mI (189) app_init: ELF file SHA256:  7a1b9ac8c...[0m
+[0;32mI (194) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (198) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (201) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (205) efuse_init: Chip rev:         v0.3[0m
+[0;32mI (209) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (216) heap_init: At 3FC94910 len 0002B6F0 (173 KiB): RAM[0m
+[0;32mI (221) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (227) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (233) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (239) spi_flash: detected chip: generic[0m
+[0;32mI (242) spi_flash: flash io: dio[0m
+[0;33mW (245) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (257) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (267) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (273) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (280) main_task: Started on CPU0[0m
+[0;32mI (280) main_task: Calling app_main()[0m
+[0;32mI (290) RFID: Create RFID SPI interface success[0m
+[0;32mI (290) RFID: Install rc522 driver scanner success[0m
+[0;32mI (290) RFID: Create rc522 scanner success[0m
+[0;32mI (290) RFID: Add RFID events success[0m
+[0;32mI (320) rc522: PCD (fw=unknown) initialized[0m
+[0;32mI (320) RFID: Initialize RFID scanner success[0m
+[0;32mI (320) Control driver: Save PWM timer config for servo success[0m
+[0;32mI (320) Control driver: Save PWM timer channel for servo success[0m
+[0;32mI (320) Control driver: Initialize LED strip object success[0m
+[0;32mI (330) Control driver: Buzzer initialized on GPIO 18[0m
+[0;32mI (330) Sensor Driver: PIR sensor initialized on GPIO 3[0m
+[0;32mI (340) Display driver: Save config for I2C master bus success[0m
+[0;32mI (340) Display driver: I2C driver on I2C configured master bus installed[0m
+[0;32mI (350) Display driver: Scanning I2C bus...[0m
+[0;32mI (360) Display driver: Found device at 0x27[0m
+[0;32mI (370) Display driver: LCD Initializing....[0m
+[0;32mI (480) Display driver: LCD initialize success[0m
+[0;32mI (490) main_task: Returned from app_main()[0m
+[0;32mI (2190) MAIN: ID Accepted, Process lock the locker[0m
+
+FreeRTOS: FreeRTOS Task "w2r_task" should not return, Aborting now!
+Core  0 register dump:
+MEPC    : 0x4038706e  RA      : 0x4038825a  SP      : 0x3fc9e4f0  GP      : 0x3fc92800  
+TP      : 0x3fc9e520  T0      : 0x00000000  T1      : 0x00000000  T2      : 0x00000000  
+S0/FP   : 0x00000000  S1      : 0x00000000  A0      : 0x3fc924b0  A1      : 0x3c034393  
+A2      : 0x00000023  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x3fc94000  
+A6      : 0x00000000  A7      : 0x00000000  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00001881  MTVEC   : 0x40380001  MCAUSE  : 0x00000002  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+Stack memory:
+3fc9e4f0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+3fc9e510: 0x00000000 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5 0x00000150 0x3fc9e430 0x00000000
+3fc9e530: 0x3fc93a9c 0x3fc93a9c 0x3fc9e528 0x3fc93a94 0x00000013 0x3fc97bb8 0x3fc97bb8 0x3fc9e528
+3fc9e550: 0x00000000 0x00000006 0x3fc9dd24 0x5f723277 0x6b736174 0x00000000 0x00000000 0x3fc9e520
+3fc9e570: 0x00000006 0x00000000 0x00000000 0x00000000 0x00000000 0x3fc94f48 0x3fc94fb0 0x3fc95018
+3fc9e590: 0x00000000 0x00000000 0x00000001 0x00000000 0x00000000 0x00000000 0x42004ef8 0x00000000
+3fc9e5b0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+3fc9e5d0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+3fc9e5f0: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+3fc9e610: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+3fc9e630: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+3fc9e650: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000
+3fc9e670: 0x00000000 0x00000000 0x00021981 0x3fc94924 0x3fc94924 0xfab91f88 0x97868982 0x79bc1b0e
+3fc9e690: 0x5d573c31 0x592b7776 0xd693d5cc 0xfeec3c62 0x2b1ee0b2 0x41384dc6 0x23284e3a 0xf11f293b
+3fc9e6b0: 0x13ebafe7 0xb34b59b7 0xd99e61fc 0x75e6f229 0x2b454f8d 0x17f22c8a 0x247d591d 0xae081658
+3fc9e6d0: 0xb88ffbde 0x3882a0c9 0x372ff47d 0x6b28d75d 0xeb558e4a 0x948a386a 0x64087813 0x1f49405a
+3fc9e6f0: 0xc37ec560 0xfb41c299 0xd7dd005b 0x5a66f2bb 0x2cbd4787 0xab400feb 0xc5f44d5d 0xd51d62e5
+3fc9e710: 0x39b287ea 0xffc97c90 0x365b155d 0x2552d7f8 0x27172900 0x49bd5fa6 0x86f33bbd 0x0ad2f9dc
+3fc9e730: 0xa659e5c7 0xf198af50 0x77a04b3a 0x89504dec 0x2923521d 0x59a1e54c 0x99752e76 0x87232b07
+3fc9e750: 0x638712e5 0x1ad8c06e 0x6d412db3 0x11ddb4bd 0x083c3323 0x863d682f 0x4d40c875 0x13443c19
+3fc9e770: 0xcf2e8708 0x17c6fda7 0x626f6a5f 0x8b0a0c5f 0x640ce719 0xa0c43102 0x53c27335 0x7295d04e
+3fc9e790: 0xbf1c689c 0x9b69552e 0x8162a4e3 0x109c58cd 0xc08b2a10 0x800774f8 0xcd205862 0x6944078b
+3fc9e7b0: 0xf34dbfc0 0x6ebe1912 0x29c75ade 0x5ea6391d 0x547765d1 0x21961621 0x6950e7e7 0xd9b0150e
+3fc9e7d0: 0x574ee838 0x93b721f2 0x391008fa 0x23002081 0x3381d435 0x42efee28 0xb320a111 0xd37d9608
+3fc9e7f0: 0xba2d70c8 0xb9ee1a0b 0x897a8425 0xdf4966bd 0xa86671e9 0xd113cd5f 0x082c9763 0x91b61db8
+3fc9e810: 0xeca7c0f3 0x9c0aae72 0xc34cc677 0xd1f94ed8 0xa0a88ca1 0x702d38a7 0xc233b597 0x7dc06bf8
+3fc9e830: 0xe4b3814e 0xff804321 0x89f85775 0x3eafc926 0xe88515c0 0x1cd4c242 0x398b545e 0x51fe14b7
+3fc9e850: 0x077d4abe 0x9b629d84 0x1deb17f0 0xa3e3766b 0x1aa1a82e 0xf4725441 0xc6f8c27e 0xa7a24019
+3fc9e870: 0xfa6e15b1 0x1ce3e62c 0x60d87a3c 0x4fe44a42 0xca51229d 0x2702688f 0x9dd324d0 0x4ab26396
+3fc9e890: 0x4e734362 0x13261a6a 0x142f90fa 0xb8d975db 0x237f2820 0x282a98db 0xda080ad0 0xa9a0011a
+3fc9e8b0: 0xaf2507a9 0x2a1cc951 0xd02c999c 0x25bd38ea 0x0a5be7ce 0xd11ab202 0x4fcdc890 0x8034e134
+3fc9e8d0: 0xc28ae5c6 0xeb199368 0x83c1d3cd 0x10f8fd9a 0x1d550ea0 0x9403c771 0xbcc65d1a 0x7db53d2f
+
+
+
+ELF file SHA256: 7a1b9ac8c
+
+Rebooting...
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x40387154
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x15ac
+load:0x403cbf10,len:0xc34
+load:0x403ce710,len:0x2fd0
+entry 0x403cbf1a
+[0;32mI (35) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (35) boot: compile time Dec  5 2025 14:00:38[0m
+[0;32mI (35) boot: chip revision: v0.3[0m
+[0;32mI (35) boot: efuse block revision: v1.1[0m
+[0;32mI (39) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (43) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (46) boot.esp32c3: SPI Flash Size : 2MB[0m
+[0;32mI (50) boot: Enabling RNG early entropy source...[0m
+[0;32mI (55) boot: Partition Table:[0m
+[0;32mI (57) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (64) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (70) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (83) boot: End of partition table[0m
+[0;32mI (86) esp_image: segment 0: paddr=00010020 vaddr=3c030020 size=0fd00h ( 64768) map[0m
+[0;32mI (104) esp_image: segment 1: paddr=0001fd28 vaddr=3fc92000 size=002f0h (   752) load[0m
+[0;32mI (105) esp_image: segment 2: paddr=00020020 vaddr=42000020 size=2d924h (186660) map[0m
+[0;32mI (138) esp_image: segment 3: paddr=0004d94c vaddr=3fc922f0 size=01588h (  5512) load[0m
+[0;32mI (140) esp_image: segment 4: paddr=0004eedc vaddr=40380000 size=11e7ch ( 73340) load[0m
+[0;32mI (156) esp_image: segment 5: paddr=00060d60 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (161) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (162) boot: Disabling RNG early entropy source...[0m
+[0;32mI (173) cpu_start: Unicore app[0m
+[0;32mI (182) cpu_start: Pro cpu start user code[0m
+[0;32mI (182) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (182) app_init: Application information:[0m
+[0;32mI (182) app_init: Project name:     rfid_locker[0m
+[0;32mI (186) app_init: App version:      1[0m
+[0;32mI (189) app_init: Compile time:     Dec  5 2025 14:00:53[0m
+[0;32mI (194) app_init: ELF file SHA256:  7a1b9ac8c...[0m
+[0;32mI (199) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (203) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (206) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (210) efuse_init: Chip rev:         v0.3[0m
+[0;32mI (214) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (221) heap_init: At 3FC94910 len 0002B6F0 (173 KiB): RAM[0m
+[0;32mI (226) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (232) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (238) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (244) spi_flash: detected chip: generic[0m
+[0;32mI (247) spi_flash: flash io: dio[0m
+[0;33mW (250) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (262) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (272) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (278) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (285) main_task: Started on CPU0[0m
+[0;32mI (285) main_task: Calling app_main()[0m
+[0;32mI (295) RFID: Create RFID SPI interface success[0m
+[0;32mI (295) RFID: Install rc522 driver scanner success[0m
+[0;32mI (295) RFID: Create rc522 scanner success[0m
+[0;32mI (295) RFID: Add RFID events success[0m
+[0;32mI (325) rc522: PCD (fw=unknown) initialized[0m
+[0;32mI (325) RFID: Initialize RFID scanner success[0m
+[0;32mI (325) Control driver: Save PWM timer config for servo success[0m
+[0;32mI (325) Control driver: Save PWM timer channel for servo success[0m
+[0;32mI (325) Control driver: Initialize LED strip object success[0m
+[0;32mI (335) Control driver: Buzzer initialized on GPIO 18[0m
+[0;32mI (335) Sensor Driver: PIR sensor initialized on GPIO 3[0m
+[0;32mI (345) Display driver: Save config for I2C master bus success[0m
+[0;32mI (345) Display driver: I2C driver on I2C configured master bus installed[0m
+[0;32mI (355) Display driver: Scanning I2C bus...[0m
+[0;32mI (365) Display driver: Found device at 0x27[0m
+[0;32mI (375) Display driver: LCD Initializing....[0m
+[0;32mI (485) Display driver: LCD initialize success[0m
+[0;32mI (495) main_task: Returned from app_main()[0m
